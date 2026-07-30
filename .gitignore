@@ -37,3 +37,5 @@ pnpm-lock.yaml
 
 # Ignore Prettier config lock file if generated
 .prettierignore
+
+*template*
