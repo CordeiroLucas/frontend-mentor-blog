@@ -1,0 +1,83 @@
+@import url(components/reset.css);
+@import url(components/global.css);
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--clr-yellow);
+}
+
+/* Base selectors for the page structure */
+.card {
+    background-color: var(--clr-white);
+    padding: 16px;
+    border: 1px solid black;
+    border-radius: 16px;
+    width: 400px;
+    box-shadow: 6px 6px 0 0 black;
+    transition: ease-in-out;
+    transition-duration: 200ms;
+
+    margin: 16px;
+}
+
+.card:hover {
+    box-shadow: 3px 3px 3px 0 black;
+    transform: scale(1.02);
+    transition: ease-in-out;
+    transition-duration: 200ms;
+}
+
+
+.card-img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 24px;
+}
+
+.badge {
+    background-color: var(--clr-yellow);
+    font-weight: bold;
+    width: fit-content;
+    padding: 4px 16px;
+    margin: 12px 0;
+    border-radius: 4px;
+}
+
+.badge-info {
+    font-weight: 400;
+}
+
+.card-title {
+    font-size: 1.4em;
+    margin-bottom: 12px;
+}
+
+.card-description {
+    font-size: 0.9em;
+    font-weight: 600;
+    color: var(--clr-gray-500);
+}
+
+.card-profile {
+    display: flex;
+    height: 50px;
+    align-items: center;
+    gap: 16px;
+}
+
+.profile-img {
+    height: 80%;
+}
+
+.avatar-name {
+    font-weight: bold;
+}
+
+.attribution {
+    position: fixed;
+    bottom: 0;
+}
+
